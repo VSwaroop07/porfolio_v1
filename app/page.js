@@ -3,6 +3,10 @@ import Image from "next/image";
 export default function Home() {
   return (
     <>
+    <head>
+        <title>Swaroop</title>
+        <meta name="description" content="Swaroop's developer portfolio is under development. Stay tuned for the launch!" />
+      </head>
        <main className="flex min-h-screen flex-col items-center justify-center bg-gradient-to-r from-black-900 to-black-800 text-white">
       <p className="text-5xl font-bold mb-4">Swaroop.codes</p>
       <p className="text-xl mb-6">In development branch — main will be merged soon...</p>
