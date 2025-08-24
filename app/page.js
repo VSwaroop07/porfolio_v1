@@ -9,7 +9,7 @@ export default function Home() {
       </head>
        <main className="flex min-h-screen flex-col items-center justify-center bg-gradient-to-r from-black-900 to-black-800 text-white">
       <p className="text-5xl font-bold mb-4">Swaroop.codes</p>
-      <p className="text-xl mb-6">In development branch — main will be merged soon...</p>
+      <p className="text-xl mb-6">In development branch -<br/> main will be merged soon...</p>
       <p className="text-lg text-gray-400">Portfolio under development...</p>
       <div className="mt-8">
         <a
